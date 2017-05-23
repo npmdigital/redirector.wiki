@@ -17,6 +17,7 @@ Test out before DNS changes
 * In your hosts file, point that domain (and www. version) to 65.61.136.20
 * Test to make sure the redirect works and adds an entry to the hits table in the DB
 * Remove hosts file entry
+
 Make DNS changes
 ---
 * Set up the domain in Rackspace
